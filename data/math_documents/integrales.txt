@@ -1,0 +1,9 @@
+
+# Intégrales
+
+Primitives usuelles:
+∫ xⁿ dx = xⁿ⁺¹/(n+1) + C
+∫ eˣ dx = eˣ + C
+∫ 1/x dx = ln|x| + C
+∫ cos(x) dx = sin(x) + C
+∫ sin(x) dx = -cos(x) + C

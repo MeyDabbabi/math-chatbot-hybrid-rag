@@ -1,0 +1,22 @@
+
+# Équations du second degré
+
+Forme générale: ax² + bx + c = 0 (avec a ≠ 0)
+
+Discriminant: Δ = b² - 4ac
+
+Solutions:
+- Si Δ > 0: deux solutions réelles
+  x₁ = (-b + √Δ) / (2a)
+  x₂ = (-b - √Δ) / (2a)
+
+- Si Δ = 0: une solution double
+  x = -b / (2a)
+
+- Si Δ < 0: pas de solution réelle
+
+Exemple: x² - 5x + 6 = 0
+a=1, b=-5, c=6
+Δ = 25 - 24 = 1
+x₁ = (5+1)/2 = 3
+x₂ = (5-1)/2 = 2

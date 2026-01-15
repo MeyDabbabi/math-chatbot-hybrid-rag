@@ -1,0 +1,61 @@
+
+# Exercices Corrigés
+
+## EXERCICE 1: Équation du second degré
+Résoudre: 2x² - 7x + 3 = 0
+
+Solution:
+a=2, b=-7, c=3
+Δ = b² - 4ac = 49 - 24 = 25
+Δ > 0, donc 2 solutions:
+x₁ = (7+5)/4 = 3
+x₂ = (7-5)/4 = 0.5
+
+Réponse: x = 3 ou x = 0.5
+
+## EXERCICE 2: Dérivée composée
+Calculer la dérivée de f(x) = (2x+1)³
+
+Solution:
+On pose u = 2x+1, donc f = u³
+f'(x) = 3u² × u'
+f'(x) = 3(2x+1)² × 2
+f'(x) = 6(2x+1)²
+
+Réponse: f'(x) = 6(2x+1)²
+
+## EXERCICE 3: Probabilités
+Un sac contient 5 billes rouges et 3 billes bleues.
+On tire 2 billes sans remise.
+Quelle est la probabilité de tirer 2 billes rouges?
+
+Solution:
+P(1ère rouge) = 5/8
+P(2ème rouge | 1ère rouge) = 4/7
+P(2 rouges) = (5/8) × (4/7) = 20/56 = 5/14
+
+Réponse: P = 5/14 ≈ 0.357
+
+## EXERCICE 4: Limite
+Calculer: lim(x→2) (x²-4)/(x-2)
+
+Solution:
+Forme indéterminée 0/0
+Factorisation: x²-4 = (x-2)(x+2)
+lim(x→2) (x-2)(x+2)/(x-2)
+lim(x→2) (x+2) = 4
+
+Réponse: lim = 4
+
+## EXERCICE 5: Suite géométrique
+uₙ = 5 × (1/2)ⁿ
+Calculer u₃ et lim(n→∞) uₙ
+
+Solution:
+u₃ = 5 × (1/2)³ = 5 × 1/8 = 5/8 = 0.625
+
+Pour la limite:
+q = 1/2, |q| < 1
+donc lim(n→∞) uₙ = 0
+
+Réponse: u₃ = 0.625 et lim = 0

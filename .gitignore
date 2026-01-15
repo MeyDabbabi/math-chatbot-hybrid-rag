@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+chroma_db/
+*.png
+metrics.json
+.env
+venv/
+.vscode/
+.DS_Store
+*.log

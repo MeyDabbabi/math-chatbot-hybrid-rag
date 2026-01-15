@@ -1,0 +1,27 @@
+
+# Fonctions Avancées
+
+## Fonction exponentielle
+exp(x) = eˣ
+Propriétés:
+- eᵃ × eᵇ = eᵃ⁺ᵇ
+- eᵃ / eᵇ = eᵃ⁻ᵇ
+- (eᵃ)ᵇ = eᵃᵇ
+- e⁰ = 1
+
+## Fonction logarithme
+ln(x) est la fonction réciproque de exp(x)
+Propriétés:
+- ln(ab) = ln(a) + ln(b)
+- ln(a/b) = ln(a) - ln(b)
+- ln(aᵇ) = b×ln(a)
+- ln(e) = 1
+- ln(1) = 0
+
+## Équations exponentielles
+eˣ = a ⇒ x = ln(a)
+e²ˣ = 7 ⇒ 2x = ln(7) ⇒ x = ln(7)/2
+
+## Équations logarithmiques
+ln(x) = 2 ⇒ x = e²
+ln(x+1) = 0 ⇒ x+1 = 1 ⇒ x = 0

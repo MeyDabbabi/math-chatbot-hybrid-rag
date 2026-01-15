@@ -1,0 +1,24 @@
+
+# Suites Numériques
+
+## Suite arithmétique
+uₙ = u₀ + n×r
+où r est la raison
+
+Somme: Sₙ = n × (u₀ + uₙ)/2
+
+## Suite géométrique
+uₙ = u₀ × qⁿ
+où q est la raison
+
+Somme: Sₙ = u₀ × (1-qⁿ⁺¹)/(1-q) si q≠1
+
+## Convergence
+Une suite converge vers L si:
+lim(n→∞) uₙ = L
+
+Exemple: uₙ = 2n + 3
+u₀ = 3, u₁ = 5, u₂ = 7 (arithmétique, r=2)
+
+Exemple: vₙ = 3 × 2ⁿ
+v₀ = 3, v₁ = 6, v₂ = 12 (géométrique, q=2)

@@ -1,0 +1,26 @@
+
+# Géométrie Analytique
+
+## Distance entre deux points
+d = √[(x₂-x₁)² + (y₂-y₁)²]
+
+## Équation d'une droite
+Forme générale: ax + by + c = 0
+Forme réduite: y = mx + p
+où m est la pente et p l'ordonnée à l'origine
+
+## Pente d'une droite
+m = (y₂-y₁)/(x₂-x₁)
+
+## Équation d'un cercle
+(x-a)² + (y-b)² = r²
+Centre: (a,b), Rayon: r
+
+## Vecteurs
+AB = (xB-xA, yB-yA)
+||AB|| = √[(xB-xA)² + (yB-yA)²]
+
+Produit scalaire: u·v = x₁x₂ + y₁y₂
+
+Exemple: Distance entre A(1,2) et B(4,6)
+d = √[(4-1)² + (6-2)²] = √[9+16] = √25 = 5

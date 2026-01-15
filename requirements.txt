@@ -1,0 +1,12 @@
+langchain==0.1.0
+langchain-community==0.0.13
+ollama==0.1.6
+chromadb==0.4.22
+sentence-transformers==2.2.2
+networkx==3.2.1
+matplotlib==3.8.2
+streamlit==1.29.0
+numpy==1.26.3
+pandas==2.1.4
+python-dotenv==1.0.0
+tiktoken==0.5.2

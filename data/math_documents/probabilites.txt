@@ -1,0 +1,26 @@
+
+# Probabilités et Statistiques
+
+## Probabilité d'un événement
+P(A) = Nombre de cas favorables / Nombre de cas possibles
+
+## Propriétés
+- 0 ≤ P(A) ≤ 1
+- P(A ∪ B) = P(A) + P(B) - P(A ∩ B)
+- P(A') = 1 - P(A) (événement complémentaire)
+
+## Probabilité conditionnelle
+P(A|B) = P(A ∩ B) / P(B)
+
+## Formule de Bayes
+P(A|B) = [P(B|A) × P(A)] / P(B)
+
+## Espérance mathématique
+E(X) = Σ [xi × P(xi)]
+
+## Variance
+Var(X) = E(X²) - [E(X)]²
+
+Exemple: Lancer un dé équilibré
+P(obtenir 4) = 1/6
+P(obtenir un nombre pair) = 3/6 = 1/2

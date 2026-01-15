@@ -1,0 +1,16 @@
+
+# Dérivées
+
+Dérivées usuelles:
+- (xⁿ)' = n·xⁿ⁻¹
+- (eˣ)' = eˣ
+- (ln x)' = 1/x
+- (sin x)' = cos x
+- (cos x)' = -sin x
+
+Règles:
+- (u+v)' = u' + v'
+- (uv)' = u'v + uv'
+
+Exemple: f(x) = x² + 3x
+f'(x) = 2x + 3

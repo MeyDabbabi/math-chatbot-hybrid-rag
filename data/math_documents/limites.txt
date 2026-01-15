@@ -1,0 +1,9 @@
+
+# Limites
+
+Règles de calcul:
+lim(u+v) = lim(u) + lim(v)
+lim(u×v) = lim(u) × lim(v)
+lim(u/v) = lim(u) / lim(v) si lim(v) ≠ 0
+
+Formes indéterminées: 0/0, ∞/∞, ∞-∞

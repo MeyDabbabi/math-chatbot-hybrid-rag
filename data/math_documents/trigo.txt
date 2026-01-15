@@ -1,0 +1,12 @@
+
+# Trigonométrie
+
+sin²(x) + cos²(x) = 1
+tan(x) = sin(x)/cos(x)
+
+Angles remarquables:
+sin(0°) = 0, cos(0°) = 1
+sin(30°) = 1/2, cos(30°) = √3/2
+sin(45°) = √2/2, cos(45°) = √2/2
+sin(60°) = √3/2, cos(60°) = 1/2
+sin(90°) = 1, cos(90°) = 0
